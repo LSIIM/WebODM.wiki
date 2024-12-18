@@ -1,1 +1,3 @@
-Aqui irão os tutoriais
+- Tutorial de Git
+- Tutorial de Github
+- Tutorial de VSCode com Git
