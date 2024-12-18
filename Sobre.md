@@ -6,4 +6,4 @@ Ele almeja ser uma plataforma para processamento de ortomosaicos, deploy de dron
 Ele começou em 2022.
 
 # Qual o seu estágio atual de desenvolvimento?
-![tanzen](https://github.com/user-attachments/assets/e50aaed5-0929-4225-94c6-3ada98f2d17b)
+![Fuck](https://github.com/user-attachments/assets/e50aaed5-0929-4225-94c6-3ada98f2d17b)
