@@ -10,4 +10,5 @@ Estamos à disposição para apoiar sua jornada conosco. Seja bem-vindo(a)!
 
 
 
-![download](https://github.com/user-attachments/assets/28ee3fef-f7ea-4642-925a-6f2b381ca81b)
+
+![global-drones-logo-W](https://github.com/user-attachments/assets/0f312721-9646-4393-a973-a7cef10322c2)
