@@ -1,0 +1,1 @@
+🛠️ Encontrou um problema? [Abra uma Issue](https://github.com/usuario/repo/issues) | 🌟 Gostou do projeto? [Dê uma estrela](https://github.com/usuario/repo)
