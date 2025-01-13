@@ -1,11 +1,6 @@
-🌟 Bem-vindo ao projeto WebODM - AgroSmart! 🌟
+# 🌟 Bem-vindo ao Projeto **WebODM - AgroSmart**! 🌟
+Agradecemos por se interessar pelo nosso projeto!
 
-Estamos super felizes com sua presença! 😄✨
+Para saber mais sobre o projeto, acesse a seção [Sobre](https://github.com/LSIIM/WebODM/wiki/Home/_edit#).
 
-Para saber mais sobre nosso projeto, clique aqui [Sobre](https://github.com/LSIIM/WebODM/wiki/Sobre)!
-
-Esperamos que você aproveite a jornada conosco!
-
-Seja sempre bem-vindo! 🥰
-
-![Blush](https://github.com/user-attachments/assets/d7504a8d-a4e0-4e29-9316-3b2d83081db6)
+Estamos à disposição para apoiar sua jornada conosco. Seja bem-vindo(a)!
