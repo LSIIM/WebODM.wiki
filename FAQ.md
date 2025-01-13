@@ -1,4 +1,6 @@
-> 📘 FAC  
+> 
+***
+📘 FAC  
 
 Bem-vindo ao FAC, onde reunimos as soluções para os desafios mais comuns enfrentados no projeto. Se algo não está funcionando como deveria, confira aqui antes de tudo!  
 
@@ -8,7 +10,7 @@ Bem-vindo ao FAC, onde reunimos as soluções para os desafios mais comuns enfre
 
 Se as branches remotas não estão aparecendo no seu projeto, siga este passo a passo para corrigir:  
 
-## Verifique o repositório remoto  
+##  Verifique o repositório remoto  
 Antes de mais nada, confirme que você está no repositório correto:  
 ```bash
 git remote -v
@@ -61,7 +63,7 @@ As vezes, mesmo após fazer algumas atualizações no código, elas não aparece
 O navegador pode estar armazenando em cache as versões anteriores dos arquivos. Para evitar isso, você pode:
 * Ctrl + F5: Para forçar o navegador a buscar a versão mais recente do site.
 * Alt + Shift + R (em algumas versões do Chrome): Limpa o cache do navegador.
-* Desabilitar cache do navegador
+* Desabilitar cache do navegador.
 
 ## Arquivos Sass  
 Se você estiver utilizando `.sass` ou `.scss`, pode ser necessário baixar e instalar o Sass para conseguir observar as mudanças.  
@@ -99,6 +101,8 @@ Após aplicar essas correções, recarregue a página para verificar se as atual
 * O que é o talhão
 * O que é um ortomosaico
 * O que é o docker compose
+
+
 
 
 
