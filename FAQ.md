@@ -8,14 +8,14 @@ Bem-vindo ao FAC, onde reunimos as soluções para os desafios mais comuns enfre
 
 Se as branches remotas não estão aparecendo no seu projeto, siga este passo a passo para corrigir:  
 
-### 1️⃣ Verifique o repositório remoto  
+1️⃣ Verifique o repositório remoto  
 Antes de mais nada, confirme que você está no repositório correto:  
 ```bash
 git remote -v
 ```
 Isso mostrará os repositórios configurados. Certifique-se de que o URL está correto.
 
-### 2️⃣ Atualize as informações remotas
+ 2️⃣ Atualize as informações remotas
 Execute o comando:
 ```bash
 git fetch
