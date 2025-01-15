@@ -387,22 +387,6 @@ class Task (models.Models):
 ```
 - No [Map.jsx](https://github.com/LSIIM/WebODM/blob/master/app/static/app/js/components/Map.jsx "Map.jsx"): Adicione o novo tipo a `let availableAISelections = ['ai_cattle', 'ai_corn', 'ai_field', 'ai_soy', 'ai_cane]`
 
-### ⚙️ Primeira build
- **1. Construção da Imagem Base:** 
-   ```bash
-   docker build -f "./Dockerfile_Base" -t webodm_webapp_base:latest .
-   ```
-
-  **2. Construção da Imagem Final::** 
-   ```bash
-   docker build -t webodm_webapp:latest .
-   ```
-
-  **3. Iniciar o Serviço:** 
-   ```bash
-   docker compose up
-   ```
-
   
 
 
