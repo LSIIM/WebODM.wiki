@@ -1,6 +1,3 @@
-> 
-***
-📘 FAC  
 
 Bem-vindo ao FAC, onde reunimos as soluções para os desafios mais comuns enfrentados no projeto. Se algo não está funcionando como deveria, confira aqui antes de tudo!  
 
