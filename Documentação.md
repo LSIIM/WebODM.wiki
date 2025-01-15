@@ -399,7 +399,14 @@ class Task (models.Models):
 
 
 
-## 🔗 Documentação da API do AgroSmart (linkar com ele)
+## 🔗 Documentação da AgroSmart API
+
+A **Agrosmart API** é uma interface desenvolvida para trabalhar em conjunto com o **WebODM Agrosmart**, oferecendo funcionalidades avançadas para gerenciar e processar tarefas relacionadas à Inteligência Artificial no contexto de agricultura de precisão. Ela facilita operações como detecção de objetos, análise da saúde de campos, processamento de imagens, entre outras. A API é essencial para integrar e automatizar fluxos de trabalho inteligentes no ambiente do WebODM Agrosmart.
+
+📄 Para mais detalhes sobre os endpoints e sua utilização, consulte a [documentação oficial da Agrosmart API](https://github.com/LSIIM/AgroSmart-AI_api/blob/master/README.md).
+
+
+
 ## 🔗 Diagramas de fluxo com NodeODM e o AgroSmartAPI
 ## 🔗 Padrão de API do WebODM para comunicar com o AgroSmart
   * Como checar se uma task ou projeto é valido e se aquele usuario tem permissão de acessa-la.
