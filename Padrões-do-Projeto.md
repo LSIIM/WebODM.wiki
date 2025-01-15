@@ -16,15 +16,35 @@ Para melhorar a legibilidade, padronização e manutenção do código, adotarem
 /**
  * [Descrição breve do que a função faz]
  *
- * @param {Tipo} nomeDoParametro - [Descrição do parâmetro]
- * @param {Tipo} outroParametro - [Descrição do parâmetro, se aplicável]
- * @returns {Tipo} [Descrição do valor retornado, se aplicável]
+ * @param {Tipo} nomeDoParametro [Descrição do parâmetro, se aplicável]
+ * @param {Tipo} outroParametro [Descrição do parâmetro, se aplicável]
+ * @returns {Tipo} [Descrição do parâmetro, se aplicável]
  *
- * @example
- * [Exemplo breve de como usar a função]
  */
 function nomeDaFuncao(param1, param2) {
     // Implementação da função
 }
  ```
+- Campos Explicados:
+  - Descrição breve: Uma frase simples explicando o que a função faz.
+  - @param: Descreve cada parâmetro da função, incluindo:
+    - Tipo: O tipo de dado do parâmetro (e.g., string, number, object).
+    - Nome: O nome do parâmetro.
+    - Descrição: O propósito ou uso do parâmetro.
+  - @returns: Descreve o valor retornado pela função, incluindo o tipo e sua finalidade. Opcional para funções que não retornam nada.
 
+- Exemplo de Aplicação
+
+```javascript
+/**
+ * Soma dois números fornecidos.
+ *
+ * @param {number} a - O primeiro número a ser somado.
+ * @param {number} b - O segundo número a ser somado.
+ * @returns {number} A soma de `a` e `b`.
+ *
+ */
+function somar(a, b) {
+    return a + b;
+}
+```
