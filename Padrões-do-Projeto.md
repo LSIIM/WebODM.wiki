@@ -18,7 +18,7 @@ Para melhorar a legibilidade, padronização e manutenção do código, adotarem
  *
  * @param {Tipo} nomeDoParametro [Descrição do parâmetro, se aplicável]
  * @param {Tipo} outroParametro [Descrição do parâmetro, se aplicável]
- * @returns {Tipo} [Descrição do parâmetro, se aplicável]
+ * @returns {Tipo} [Descrição do valor retornado, se aplicável]
  *
  */
 function nomeDaFuncao(param1, param2) {
