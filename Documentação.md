@@ -313,6 +313,66 @@ Substitua `<webapp_ip>` e `<webapp_port>` pelos valores corretos do seu ambiente
     }
   }
   ```
+
+### 📊 API Polinomial Health
+
+- **Endpoint:**`http://<webapp_ip>:<webapp_port>/api/projects/<project_id>/tasks/<task_id>/process/polinomialHealth`
+- **Método:** POST
+- **Query Parameters:**
+  - `project_pk` (integer, required): ID do projeto.
+  - `pk` (string, required): ID da tarefa.
+- **Headers:**
+  - `Content-Type: application/json`
+- **Descrição:** Envia um `processing_requests` para um endpoint especificado pela variavel de ambiente `WO_AGROSMART_API_ADDRESS`.
+
+- **Body Schema:**
+
+```json
+  {
+    "type": "object",
+    "properties": {
+      "processing_requests": {
+        "type": "object",
+        "properties": {
+          "fields_to_process": {
+            "type": "array",
+            "items": { "type": "number" }
+          },
+          "polynomial_degree": {
+            "type": "number"
+          },
+          "points": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "x": { "type": "number" },
+                "y": { "type": "number" }
+              },
+              "required": ["x", "y"]
+            }
+          }
+        },
+        "required": ["fields_to_process", "polynomial_degree", "points"]
+      }
+    },
+    "required": ["processing_requests"]
+  }
+```
+
+- **Example Body:**
+
+```json
+  {
+    "processing_requests": {
+      "fields_to_process": [1, 2],
+      "polynomial_degree": 3, 
+      "points": [],
+    },
+  }
+```
+
+
 ### 🌍 Exibição do Mapa 
 
   Ele é dividido em dois componentes, o primeiro componente, a `MapView`, é responsável por exibir algumas informações adicionais além do mapa. Onde a magia realmente acontece é no componente chamado `Map`.
