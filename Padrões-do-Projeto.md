@@ -71,6 +71,8 @@ Também é interessante apresentar prints de código e/ou prints do bug.
 Para manter formalizar as reviews utilizaremos o método do pull request pelo Github
 
 1. Após você commitar as alterações da sua branch e der push, abra sua branch no github e clique em Compare & Pull Request
-![image](https://github.com/user-attachments/assets/8f7dd0ed-ced0-41af-9709-626e55a7b54a)
-2. Selecione a branch que você quer dar merge ( Geralmente a branch dev )
-![image](https://github.com/user-attachments/assets/73a5178b-0eb3-4af6-ad4b-c92139861395)
+![image](https://github.com/user-attachments/assets/84b11e83-73a7-43bb-b343-d6e1207f4eec)
+2. Em compare & pull request selecione a branch que você quer dar merge
+![image](https://github.com/user-attachments/assets/571aa73b-1b6d-4d61-9ffc-b5799aecfab2)
+3. Por fim selecione um Reviewer
+![image](https://github.com/user-attachments/assets/5621bd2e-0909-4507-b3c4-2cc2cd06ddd1)
