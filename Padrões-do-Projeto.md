@@ -48,3 +48,29 @@ function somar(a, b) {
     return a + b;
 }
 ```
+
+***
+
+# 🐛 Padrão de Issue
+
+Para manter uma padronização, siga este formato para facilitar a montagem e resolução das issues:
+
+## A descrição deve responder as seguintes perguntas
+
+* O que está acontecendo?
+* Como reproduzir o erro?
+* Onde possivelmente está o problema?
+* Possível abordagem
+
+Também é interessante apresentar prints de código e/ou prints do bug.
+
+***
+
+# 🔀 Pull Requests
+
+Para manter formalizar as reviews utilizaremos o método do pull request pelo Github
+
+1. Após você commitar as alterações da sua branch e der push, abra sua branch no github e clique em Compare & Pull Request
+![image](https://github.com/user-attachments/assets/8f7dd0ed-ced0-41af-9709-626e55a7b54a)
+2. Selecione a branch que você quer dar merge ( Geralmente a branch dev )
+![image](https://github.com/user-attachments/assets/73a5178b-0eb3-4af6-ad4b-c92139861395)
