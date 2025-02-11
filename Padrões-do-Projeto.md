@@ -70,9 +70,20 @@ Também é interessante apresentar prints de código e/ou prints do bug.
 
 Para manter formalizar as reviews utilizaremos o método do pull request pelo Github
 
-1. Após você commitar as alterações da sua branch e der push, abra sua branch no github e clique em Compare & Pull Request
-![image](https://github.com/user-attachments/assets/84b11e83-73a7-43bb-b343-d6e1207f4eec)
-2. Em compare & pull request selecione a branch que você quer dar merge
-![image](https://github.com/user-attachments/assets/571aa73b-1b6d-4d61-9ffc-b5799aecfab2)
-3. Por fim selecione um Reviewer
-![image](https://github.com/user-attachments/assets/5621bd2e-0909-4507-b3c4-2cc2cd06ddd1)
+## 1. Após você commitar as alterações da sua branch e der push, abra sua branch no github e clique em Compare & Pull Request
+
+![image](https://github.com/user-attachments/assets/9c9168cc-ed4a-4507-810c-e99b913584bf)
+
+## 2. Em compare & pull request selecione o repositório do LSIIM/WebODM
+
+![image](https://github.com/user-attachments/assets/effc79ba-b703-4d3e-946f-da71656e31d5)
+
+## 3. Selecione a branch base que você quer dar merge
+
+![image](https://github.com/user-attachments/assets/eaac9020-c3d6-486f-b3c4-0c0334d00a9e)
+
+## 4. Por fim, selecione um reviewer
+
+![image](https://github.com/user-attachments/assets/930dd4d4-151d-42fe-b5db-1932d3784fda)
+
+
